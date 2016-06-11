@@ -9,3 +9,5 @@ Binaries for Windows MSVC (64 bits): [Download](https://dl.dropboxusercontent.co
 ![](http://i.imgur.com/46zBCJO.png)
 
 ![](http://i.imgur.com/VcIn2ss.png)
+
+![](https://dl.dropboxusercontent.com/u/6189681/into_werewolf_returns_by_abysswolf_xbr.gif)
