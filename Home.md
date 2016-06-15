@@ -1,8 +1,7 @@
 ## dpixel
-A Pixel Art Remaster Tool using classic algorithms that can open and export jpg, png, gif and animated gif. It process images using CPU. Shaders are going to be added soon.
+A Pixel Art Remaster Tool using classic algorithms that can open and export **jpg**, **png**, animated **gif**. 
 
-
-**dpixel** opens png, jpg and gif, although jpg is not a good format to handle pixel art.
+![](https://dl.dropboxusercontent.com/u/6189681/BlackMage_comparison.gif)
 
 * Binaries for Windows (32 bits): [Download](https://github.com/marcoc2/dpixel/releases/download/v0.1/dpixel_0.1_windows_mingw_x86.zip)
 
@@ -10,6 +9,4 @@ A Pixel Art Remaster Tool using classic algorithms that can open and export jpg,
 
 ![](http://i.imgur.com/46zBCJO.png)
 
-![](http://i.imgur.com/VcIn2ss.png)
-
-![](https://dl.dropboxusercontent.com/u/6189681/into_werewolf_returns_by_abysswolf_xbr.gif)
+![](https://dl.dropboxusercontent.com/u/6189681/depixel_app/mac_depixel.png)
