@@ -10,3 +10,5 @@ A Pixel Art Remaster Tool using classic algorithms that can open and export **jp
 ![](http://i.imgur.com/46zBCJO.png)
 
 ![](https://dl.dropboxusercontent.com/u/6189681/depixel_app/mac_depixel.png)
+
+![](https://dl.dropboxusercontent.com/u/6189681/dpixel_demo.mp4)
