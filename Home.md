@@ -3,7 +3,7 @@ A Pixel Art Remaster Tool using classic algorithms that can open and export **jp
 
 ![](https://dl.dropboxusercontent.com/u/6189681/BlackMage_comparison.gif)
 
-* Binaries for Windows (32 bits): [Download](https://github.com/marcoc2/dpixel/releases/download/v0.1/dpixel_0.1_windows_mingw_x86.zip)
+* Binaries for Windows (32 bits): [Download](https://github.com/marcoc2/dpixel/releases/download/v0.1.1/dpixel_0.1.1_windows_mingw_x86.zip)
 
 * Binaries for Mac OSX: [Download](https://github.com/marcoc2/dpixel/releases/download/v0.1/dpixel_0.1_mac.app.zip)
 
